@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working on MERN Stack <br>👯 I’m looking to collaborate on solving and building  real word applications where I can apply my theoretical knowledge to the practical knowledge for gaining experience .<br>🤝 I’m looking for help with <br>🌱 I’m currently learning Artificial Intelligence , Machine Learning <br>💬 Ask me about : Collaboration<br>⚡ Fun fact : I become another level of coder  when there is a Music and Tea/Coffee with me.
 
 
 ## 🌐 Socials:
